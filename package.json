@@ -1,0 +1,28 @@
+{
+  "name": "@hcl/aifd-react-keycloak",
+  "version": "1.0.0",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/aifd-react-keycloak.cjs",
+  "module": "./dist/aifd-react-keycloak.js",
+  "exports": {
+    ".": {
+      "import": "./dist/aifd-react-keycloak.js",
+      "require": "./dist/aifd-react-keycloak.cjs"
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "prepare": "vite build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "keycloak-js": "^26.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.2.0"
+  }
+}
